@@ -1,6 +1,10 @@
 # CalculadoraIA
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 22.3.0.
+Aplicación web de calculadora creada con Angular y componentes standalone.
+
+La interfaz está en `src/app/calculadora/calculadora.component.html` y sus estilos
+en `src/app/calculadora/calculadora.component.css`. La lógica de operaciones se
+encuentra en `src/app/calculadora/calculadora.service.ts`.
 
 ## Development server
 
